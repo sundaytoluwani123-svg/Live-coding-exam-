@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japa Savings Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVSe0Jdl6PHqqOa6RNgp77SCVyj-LfTpv9h-puyIBqew&s" type="image/x-icon">
+</head>
+<body>
+  <!-- The Animated Sky & Planes Layer -->
+  <canvas id="skyCanvas"></canvas>
+
+  <div class="container">
+    <header>
+      <h1>✈️ Japa Savings Checker</h1>
+      <p>Calculate your relocation runway and track your growth</p>
+    </header>
+    
+       
+
+    <div class="card">
+      <form id="japaForm">
+        <div class="form-group">
+          <label for="country">Destination Country</label>
+          <select id="country" required>
+            <option value="" disabled selected>Select destination</option>
+            <option value="canada">Canada (₦25,000,000)</option>
+            <option value="uk">United Kingdom (₦20,000,000)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="currentSavings">Current Savings (₦)</label>
+          <input type="number" id="currentSavings" placeholder="e.g. 5000000" min="0" required>
+        </div>
+
+        <div class="form-group">
+          <label for="monthlySavings">Monthly Savings Target (₦)</label>
+          <input type="number" id="monthlySavings" placeholder="e.g. 500000" min="1" required>
+        </div>
+
+        <button type="submit" id="checkBtn">Check My Readiness</button>
+      </form>
+    </div>
+
+    <!-- Task A Result Display -->
+    <div id="statusCard" class="card result-card hidden">
+      <h3>Status Overview</h3>
+      <div id="statusBadge" class="badge"></div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-label">Gap Remaining</span>
+          <span id="gapAmount" class="stat-value">₦0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Time Needed</span>
+          <span id="monthsNeeded" class="stat-value">0 months</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Task B Monthly Tracker Loop -->
+    <div id="trackerCard" class="card result-card hidden">
+      <h3>📈 Month-by-Month Projection</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Running Balance</th>
+            </tr>
+          </thead>
+          <tbody id="trackerBody">
+            <!-- Dynamic loop content goes here -->
+          </tbody>
+        </table>
+      </div>
+      <div id="successMessage" class="success-banner hidden">🎉 Target Reached! Success.</div>
+    </div>
+  </div>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>

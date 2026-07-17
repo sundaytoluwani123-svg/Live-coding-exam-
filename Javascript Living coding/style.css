@@ -1,0 +1,91 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #77dd11;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #8b4513;
+    }
+
+    p {
+      color: #555;
+    }
+
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #79d279;
+      border-radius: 6px;
+      margin: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #260a7b;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    button:hover {
+      background-color: #1e0ad1;
+    }
+
+    #resultBox {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .deal {
+      color: green;
+    }
+
+    .middle {
+      color: #b8860b;
+    }
+
+    .low {
+      color: red;
+    }
+
+    #roundsList {
+      list-style: none;
+      padding: 0;
+      max-width: 400px;
+      margin: 20px auto 0 auto;
+      text-align: left;
+    }
+
+    #roundsList li {
+      padding: 10px;
+      margin-bottom: 8px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .round-deal {
+      background-color: #d4f5d4;
+      color: green;
+    }
+
+    .round-middle {
+      background-color: #fff3cd;
+      color: #b8860b;
+    }
+
+    .round-low {
+      background-color: #f8d7da;
+      color: red;
+    }
+
+    hr {
+      max-width: 400px;
+      margin: 30px auto;
+      border: 1px solid #e0c9a6;
+    }
